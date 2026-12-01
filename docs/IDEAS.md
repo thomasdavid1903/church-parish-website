@@ -40,6 +40,6 @@ Content that's left as it is for now, but should be checked before go-live:
 - **Visit page:** station, bus and parking details.
 - **Services page:** how long the services last.
 - **News posts:** "Annual Parish Assembly" vs "Annual Parish Meeting".
-- **Clergy page:** photos of Hieromonk Theodore and Deacon Sergei.
+- **Clergy page:** photos of Hieromonk Theodore and Protodeacon Sergei.
 - **Russian text:** a native speaker's check.
 - **Sacraments page:** the text is drafted from the existing pages and general Orthodox practice. Ask the clergy to check it.

@@ -532,6 +532,15 @@ a[href^="tel:"] { padding: 0.65rem 0; white-space: nowrap; }
 	border-top: 1px solid rgba(255, 255, 255, 0.12);
 	color: #b7ada1;
 }
+.parish-footer__legal p { margin: 0; }
+.parish-footer__policies {
+	list-style: none;
+	margin: 0 0 0.5rem;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 1.5rem;
+}
 
 /* ---------- Daily readings ([parish_readings]) ---------- */
 

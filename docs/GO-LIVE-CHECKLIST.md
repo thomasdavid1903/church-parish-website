@@ -33,6 +33,8 @@ Everything to finish before the new site is switched on and announced to the par
 
 ## 3. Donations
 
+Full plan, options and security: [DONATIONS-PLAN.md](DONATIONS-PLAN.md).
+
 - [ ] Provider account opened in the Cathedral's name, linked to the Cathedral's bank account
 - [ ] Charity number (234203) and HMRC Gift Aid details entered with the provider
 - [ ] Donation form added to the Donate page (EN and RU)
@@ -75,7 +77,7 @@ Everything to finish before the new site is switched on and announced to the par
 - [ ] Services page: how long the services last
 - [ ] "Annual Parish Assembly" vs "Annual Parish Meeting": one name used everywhere
 - [ ] Group pages: placeholders ("name to be added") filled in by group leaders
-- [ ] Updated clergy photos: current, good-quality photos of every priest and deacon (including the missing ones of Hieromonk Theodore and Deacon Sergei), with their permission
+- [ ] Updated clergy photos: current, good-quality photos of every priest and deacon (including the missing ones of Hieromonk Theodore and Protodeacon Sergei), with their permission
 - [ ] Photo gallery: photos added and published, or left as a draft
 - [ ] Permission and credit for every photo; photo policy wording agreed
 - [ ] Demo / sample news posts replaced with real ones (or kept only if true and current)
@@ -83,8 +85,8 @@ Everything to finish before the new site is switched on and announced to the par
 - [ ] Telegram plugin: new news posts are sent to the Cathedral's Telegram channel (t.me/ROCORinLondon) automatically. Needs a Telegram bot added as a channel admin; test with a post in EN and RU
 - [ ] Footer: address, charity number, Gift Aid note correct
 - [ ] Search for leftover placeholder text ("lorem", "TBC", "to be added", "Not acquired yet")
-- [ ] Privacy policy page written (contact form, donations, cookies, embedded Google Calendar / Maps) and linked in the footer
-- [ ] Safeguarding statement / contact, if the diocese requires one (Sunday School, Youth Group)
+- [ ] Privacy policy: the footer links to the diocese's Web Site Privacy Policy (English only). Check with the diocese that it covers this site (the Cathedral is a separate charity, no. 234203), and that it mentions the contact form, donations and the embedded Google Calendar / Maps
+- [x] Safeguarding: the footer links to the diocese's Safeguarding Policy (English only)
 
 ## 6. Service calendar
 

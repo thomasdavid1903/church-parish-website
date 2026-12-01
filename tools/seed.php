@@ -900,17 +900,9 @@ function sd_pages(): array {
 						),
 					)
 				)
-				. sd_columns(
-					array(
-						sd_card(
-							sd_h( 'Funerals and memorial services' )
-							. sd_p( 'In the event of a death, please contact one of the <a href="{{url:clergy}}">clergy</a> as soon as possible to arrange the funeral. Memorial services (panikhidas) for the departed can also be arranged with the clergy.' )
-						),
-						sd_card(
-							sd_h( 'Other services' )
-							. sd_p( 'Blessings of homes and cars, prayer services (molebens) and visits to the sick at home or in hospital can be arranged with the <a href="{{url:clergy}}">clergy</a>.' )
-						),
-					)
+				. sd_card(
+					sd_h( 'Other services' )
+					. sd_p( 'Funerals and memorial services (panikhidas), blessings of homes and cars, prayer services (molebens) and visits to the sick at home or in hospital can be arranged with the <a href="{{url:clergy}}">clergy</a>.' )
 				),
 		),
 		'ru' => array(
@@ -943,17 +935,9 @@ function sd_pages(): array {
 						),
 					)
 				)
-				. sd_columns(
-					array(
-						sd_card(
-							sd_h( 'Отпевание и панихиды' )
-							. sd_p( 'В случае кончины близкого человека, пожалуйста, как можно скорее обратитесь к одному из <a href="{{url:clergy}}">священников</a>, чтобы договориться об отпевании. Панихиду по усопшим также можно заказать у духовенства.' )
-						),
-						sd_card(
-							sd_h( 'Другие требы' )
-							. sd_p( 'Освящение дома и автомобиля, молебны, посещение больных на дому или в больнице — по договорённости с <a href="{{url:clergy}}">духовенством</a>.' )
-						),
-					)
+				. sd_card(
+					sd_h( 'Другие требы' )
+					. sd_p( 'Отпевание и панихиды, освящение дома и автомобиля, молебны, посещение больных на дому или в больнице — по договорённости с <a href="{{url:clergy}}">духовенством</a>.' )
 				),
 		),
 	);
@@ -1233,7 +1217,7 @@ function sd_pages(): array {
 			)
 			. sd_columns(
 				array(
-					sd_person( 'Visiting Deacon', 'Deacon Sergei Baranov', '' ),
+					sd_person( 'Visiting Deacon', 'Protodeacon Sergei Baranov', '' ),
 					'',
 					'',
 				)
@@ -1258,7 +1242,7 @@ function sd_pages(): array {
 			)
 			. sd_columns(
 				array(
-					sd_person( 'Приезжий диакон', 'Диакон Сергий Баранов', '' ),
+					sd_person( 'Приезжий диакон', 'Протодиакон Сергий Баранов', '' ),
 					'',
 					'',
 				)

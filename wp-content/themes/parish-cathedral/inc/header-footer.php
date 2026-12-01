@@ -61,7 +61,7 @@ function parish_language_switcher(): string {
 add_shortcode(
 	'parish_header',
 	function () {
-		$cross = '<svg class="parish-masthead__cross" viewBox="0 0 34 44" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="15" y="0" width="4" height="44"/><rect x="10" y="5" width="14" height="3"/><rect x="4" y="13" width="26" height="4"/><rect x="9" y="29" width="16" height="3.2" transform="rotate(-18 17 30.6)"/></g></svg>';
+		$cross = '<svg class="parish-masthead__cross" viewBox="0 0 34 44" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="15" y="0" width="4" height="44"/><rect x="10" y="5" width="14" height="3"/><rect x="4" y="13" width="26" height="4"/><rect x="9" y="29" width="16" height="3.2" transform="rotate(18 17 30.6)"/></g></svg>';
 
 		ob_start();
 		?>
@@ -185,8 +185,13 @@ add_shortcode(
 			<?php endif; ?>
 		</div>
 		<div class="parish-footer__legal">
-			© <?php echo esc_html( gmdate( 'Y' ) ); ?>
-			<?php echo esc_html( parish_t( 'Cathedral of the Nativity of the Mother of God and the Holy Royal Martyrs (ROCOR). Registered Charity no. 234203.', 'Собор Рождества Пресвятой Богородицы и Святых Царственных Мучеников (РПЦЗ). Зарегистрированная благотворительная организация № 234203.' ) ); ?>
+			<?php // The diocese's policies apply to the Cathedral. They exist only in English, so the Russian labels say so. ?>
+			<ul class="parish-footer__policies">
+				<li><a href="https://orthodox-europe.org/english/diocese/chancellery/key-documents/safeguarding-policy/"><?php echo esc_html( parish_t( 'Safeguarding policy', 'Политика безопасности детей и уязвимых взрослых (на английском)' ) ); ?></a></li>
+				<li><a href="https://orthodox-europe.org/english/diocese/chancellery/key-documents/privacy-policy/"><?php echo esc_html( parish_t( 'Privacy policy', 'Политика конфиденциальности (на английском)' ) ); ?></a></li>
+			</ul>
+			<p>© <?php echo esc_html( gmdate( 'Y' ) ); ?>
+			<?php echo esc_html( parish_t( 'Cathedral of the Nativity of the Mother of God and the Holy Royal Martyrs (ROCOR). Registered Charity no. 234203.', 'Собор Рождества Пресвятой Богородицы и Святых Царственных Мучеников (РПЦЗ). Зарегистрированная благотворительная организация № 234203.' ) ); ?></p>
 		</div>
 		<?php
 		return parish_compact_html( ob_get_clean() );
