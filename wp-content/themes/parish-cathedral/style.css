@@ -458,6 +458,9 @@ a[href^="tel:"] { padding: 0.65rem 0; white-space: nowrap; }
 	border-radius: 4px;
 	background: var(--wp--preset--color--white);
 }
+/* Policy documents (PDFs) on the Safeguarding and Privacy pages: most of the screen height. */
+.parish-embed--document iframe { height: 80vh; min-height: 480px; }
+.parish-embed__note { margin-top: 0.5rem; font-size: 0.9rem; color: var(--wp--preset--color--muted); }
 
 /* ---------- Footer ---------- */
 

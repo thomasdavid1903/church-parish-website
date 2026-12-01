@@ -185,10 +185,9 @@ add_shortcode(
 			<?php endif; ?>
 		</div>
 		<div class="parish-footer__legal">
-			<?php // The diocese's policies apply to the Cathedral. They exist only in English, so the Russian labels say so. ?>
 			<ul class="parish-footer__policies">
-				<li><a href="https://orthodox-europe.org/english/diocese/chancellery/key-documents/safeguarding-policy/"><?php echo esc_html( parish_t( 'Safeguarding policy', 'Политика безопасности детей и уязвимых взрослых (на английском)' ) ); ?></a></li>
-				<li><a href="https://orthodox-europe.org/english/diocese/chancellery/key-documents/privacy-policy/"><?php echo esc_html( parish_t( 'Privacy policy', 'Политика конфиденциальности (на английском)' ) ); ?></a></li>
+				<li><a href="<?php echo esc_url( parish_page_url( 'safeguarding' ) ); ?>"><?php echo esc_html( parish_t( 'Safeguarding', 'Безопасность детей и уязвимых взрослых' ) ); ?></a></li>
+				<li><a href="<?php echo esc_url( parish_page_url( 'privacy-policy' ) ); ?>"><?php echo esc_html( parish_t( 'Privacy policy', 'Политика конфиденциальности' ) ); ?></a></li>
 			</ul>
 			<p>© <?php echo esc_html( gmdate( 'Y' ) ); ?>
 			<?php echo esc_html( parish_t( 'Cathedral of the Nativity of the Mother of God and the Holy Royal Martyrs (ROCOR). Registered Charity no. 234203.', 'Собор Рождества Пресвятой Богородицы и Святых Царственных Мучеников (РПЦЗ). Зарегистрированная благотворительная организация № 234203.' ) ); ?></p>

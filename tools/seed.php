@@ -1435,6 +1435,52 @@ function sd_pages(): array {
 		),
 	);
 
+	/*
+	 * ---- Safeguarding and Privacy (linked from the footer) ----
+	 * Each page shows the Diocese's own policy document (a PDF on orthodox-europe.org),
+	 * so it is always the Diocese's current text. The documents are in English only.
+	 */
+	$policy = function ( string $pdf, string $title, string $lang ): string {
+		$ru   = 'ru' === $lang;
+		$note = $ru
+			? 'Документ на английском языке. Если он не отображается, <a href="' . $pdf . '">откройте его здесь</a>.'
+			: 'If the document does not show, <a href="' . $pdf . '">open it here</a>.';
+		return sd_html( '<div class="parish-embed parish-embed--document"><iframe src="' . $pdf . '#view=FitH" title="' . $title . '" loading="lazy"></iframe></div>' )
+			. sd_p( $note, 'parish-embed__note' );
+	};
+	$safeguarding_pdf = 'https://orthodox-europe.org/wp-content/uploads/2025/02/Safeguarding-Policy-2025-WIP.pdf';
+	$privacy_pdf      = 'https://orthodox-europe.org/wp-content/uploads/2025/02/Web-Site-Privacy-Policy-2025.pdf';
+
+	$pages['safeguarding'] = array(
+		'en' => array(
+			'slug'    => 'safeguarding',
+			'title'   => 'Safeguarding',
+			'content' => sd_p( 'The Cathedral follows the Safeguarding Policy of the Diocese of Great Britain and Western Europe (ROCOR).' )
+				. $policy( $safeguarding_pdf, 'Safeguarding Policy of the Diocese of Great Britain and Western Europe', 'en' ),
+		),
+		'ru' => array(
+			'slug'    => 'bezopasnost',
+			'title'   => 'Безопасность детей и уязвимых взрослых',
+			'content' => sd_p( 'Собор следует Политике безопасности Епархии Великобритании и Западной Европы (РПЦЗ).' )
+				. $policy( $safeguarding_pdf, 'Политика безопасности Епархии Великобритании и Западной Европы', 'ru' ),
+		),
+	);
+
+	$pages['privacy-policy'] = array(
+		'en' => array(
+			'slug'    => 'privacy-policy',
+			'title'   => 'Privacy policy',
+			'content' => sd_p( 'This website follows the Web Site Privacy Policy of the Diocese of Great Britain and Western Europe (ROCOR).' )
+				. $policy( $privacy_pdf, 'Web Site Privacy Policy of the Diocese of Great Britain and Western Europe', 'en' ),
+		),
+		'ru' => array(
+			'slug'    => 'politika-konfidencialnosti',
+			'title'   => 'Политика конфиденциальности',
+			'content' => sd_p( 'Этот сайт следует Политике конфиденциальности веб-сайта Епархии Великобритании и Западной Европы (РПЦЗ).' )
+				. $policy( $privacy_pdf, 'Политика конфиденциальности веб-сайта Епархии Великобритании и Западной Европы', 'ru' ),
+		),
+	);
+
 	return $pages;
 }
 
@@ -1719,6 +1765,13 @@ if ( ! get_option( 'parish_calendar_id_ru' ) ) {
 sd_languages();
 sd_translate_strings();
 
+// WordPress ships an unpublished "Privacy Policy" page at /privacy-policy/. Remove it,
+// or our Privacy policy page (same address) would reuse that empty draft.
+$sd_wp_privacy = get_post( (int) get_option( 'wp_page_for_privacy_policy' ) );
+if ( $sd_wp_privacy && 'privacy-policy' === $sd_wp_privacy->post_name && 'draft' === $sd_wp_privacy->post_status ) {
+	wp_delete_post( $sd_wp_privacy->ID, true );
+}
+
 $sd_defs = sd_pages();
 $sd_ids  = array();
 foreach ( $sd_defs as $key => $def ) {
@@ -1727,6 +1780,10 @@ foreach ( $sd_defs as $key => $def ) {
 		$sd_ids[ $key ][ $lang ] = sd_upsert_page( $def[ $lang ] + array( 'status' => $def['status'] ?? 'publish' ), $lang, (int) ( $parent[ $lang ] ?? 0 ) );
 	}
 	pll_save_post_translations( array_filter( $sd_ids[ $key ] ) );
+}
+// Tell WordPress which page is the privacy policy (it links to it, e.g. on the login screen).
+if ( ! empty( $sd_ids['privacy-policy']['en'] ) ) {
+	update_option( 'wp_page_for_privacy_policy', $sd_ids['privacy-policy']['en'] );
 }
 
 // Banner photo under each page title (the page's featured image).

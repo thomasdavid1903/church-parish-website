@@ -85,8 +85,8 @@ Full plan, options and security: [DONATIONS-PLAN.md](DONATIONS-PLAN.md).
 - [ ] Telegram plugin: new news posts are sent to the Cathedral's Telegram channel (t.me/ROCORinLondon) automatically. Needs a Telegram bot added as a channel admin; test with a post in EN and RU
 - [ ] Footer: address, charity number, Gift Aid note correct
 - [ ] Search for leftover placeholder text ("lorem", "TBC", "to be added", "Not acquired yet")
-- [ ] Privacy policy: the footer links to the diocese's Web Site Privacy Policy (English only). Check with the diocese that it covers this site (the Cathedral is a separate charity, no. 234203), and that it mentions the contact form, donations and the embedded Google Calendar / Maps
-- [x] Safeguarding: the footer links to the diocese's Safeguarding Policy (English only)
+- [ ] Privacy policy page (EN and RU) shows the diocese's Web Site Privacy Policy PDF. Check with the diocese that it covers this site (the Cathedral is a separate charity, no. 234203), and that it covers the contact form, donations, cookies and the embedded Google Calendar / Maps
+- [ ] Safeguarding page (EN and RU) shows the diocese's Safeguarding Policy PDF. The policy (1.3.2) requires the Cathedral Safeguarding Officer's name and contact details to be displayed: add them to the page. Check the PDF is still the current version (its file name ends in "WIP")
 
 ## 6. Service calendar
 
