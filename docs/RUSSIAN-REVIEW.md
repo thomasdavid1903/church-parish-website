@@ -9,7 +9,7 @@ Each Russian page is checked by one Russian speaker. Word counts are the page's 
 | 3 | Services | bogosluzheniya | 304 | 367 | Person B |
 | 4 | Donate | pozhertvovaniya | 267 | 293 | Person B |
 | 5 | Visit | kak-nas-najti | 230 | 281 | Person C |
-| 6 | Sacraments | tainstva | 171 | 222 | Person C |
+| 6 | Sacraments | tainstva | 145 | 190 | Person C |
 | 7 | Youth group | molodezhnaya-gruppa | 114 | 121 | Person C |
 | 8 | Contact | kontakty | 112 | 128 | Person C |
 | 9 | Gallery | fotogalereya | 110 | 116 | Person D |
@@ -21,7 +21,7 @@ Each Russian page is checked by one Russian speaker. Word counts are the page's 
 | 15 | Sunday school | voskresnaya-shkola | 49 | 60 | Person D |
 | 16 | Daily readings | chteniya-dnya | 46 | 57 | Person D |
 | 17 | News | novosti | 0 | 0 | Person D |
-| | **Total** | | **3,342** | **4,091** | |
+| | **Total** | | **3,316** | **4,059** | |
 
 ## Workload
 
@@ -29,7 +29,7 @@ Each Russian page is checked by one Russian speaker. Word counts are the page's 
 |---|---|---|
 | Person A | 1 | 1,041 |
 | Person B | 3 | 1,122 |
-| Person C | 4 | 627 |
+| Person C | 4 | 601 |
 | Person D | 9 | 552 |
 
 ## Notes
