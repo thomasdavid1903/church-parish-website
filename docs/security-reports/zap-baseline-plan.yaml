@@ -1,0 +1,32 @@
+env:
+  contexts:
+    - name: parish-test
+      urls:
+        - https://ivory-guanaco-454460.hostingersite.com/
+      includePaths:
+        - https://ivory-guanaco-454460.hostingersite.com.*
+  parameters:
+    failOnError: true
+    progressToStdout: true
+jobs:
+  - type: passiveScan-config
+    parameters:
+      maxAlertsPerRule: 10
+  - type: spider
+    parameters:
+      context: parish-test
+      maxDuration: 1
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 5
+  - type: report
+    parameters:
+      template: traditional-html
+      reportDir: C:/Users/tommy/AppData/Local/Temp/claude/s/623117001833/scratchpad/zap
+      reportFile: zap-baseline-report
+      reportTitle: ZAP baseline scan - parish test site
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: C:/Users/tommy/AppData/Local/Temp/claude/s/623117001833/scratchpad/zap
+      reportFile: zap-baseline-report

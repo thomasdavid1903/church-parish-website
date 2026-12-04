@@ -133,6 +133,7 @@ Full plan, options and security: [DONATIONS-PLAN.md](DONATIONS-PLAN.md).
 - [ ] Login attempts limited (Hostinger tools or a small plugin)
 - [ ] Backups confirmed running and a copy kept off Hostinger
 - [ ] Someone named to check updates and backups monthly
+- [ ] ZAP baseline scan re-run on the real domain, and the open items in [SECURITY-CHECK.md](SECURITY-CHECK.md) done (newer PHP, rename the `admin` account)
 
 ## 10. Search engines and analytics
 
